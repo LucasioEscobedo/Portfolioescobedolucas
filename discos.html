@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- 1. Cambiá el título de la pestaña -->
+<title>Discos · Escobedo Lucas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<!-- 2. Color de esta categoría (el mismo que su línea en el mapa):
+        línea principal: var(--line) · ramal digital: var(--ramal-a) · ramal impreso: var(--ramal-b) -->
+<body style="--c:var(--line)">
+
+<header class="cab">
+  <div class="contenedor cab-fila">
+    <a class="marca" href="index.html">Escobedo Lucas</a>
+    <nav class="enlaces" aria-label="Principal">
+      <a href="index.html">Inicio</a>
+      <!-- <a href="recorrido.html">Recorrido</a> -->
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main class="contenedor">
+
+  <!-- 3. Título y presentación de la categoría -->
+  <h1><span class="punto"></span>Discos</h1>
+  <p class="lead">Diseño de Booklets y Back Covers de CDs de álbumes.</p>
+
+  <!-- 4. UN BLOQUE POR EMPRESA O PROYECTO.
+        Para agregar otra empresa, copiá todo el <section> de abajo y pegalo después. -->
+  <section class="trabajo" id="empresa-uno">
+    <h2>The Neighbourhood</h2>
+    <p class="desc">2026 · Diseño del tray del CD.</p>
+
+    <div class="piezas">
+
+
+      <!-- PDF: se ve completo en la página (clase "ancha" = ocupa todo el ancho) -->
+      <figure class="pieza ancha">
+        <iframe src="/ARCHIVOS/Discos/IM SORRY & LOVE COLLECTION BACK COVER IMPRESION.pdf" title="" loading="lazy"></iframe>
+        <figcaption>
+          <span>Back Cover de los EP "The Love Collection" y "I'm Sorry..."</span>
+          <span class="acciones">
+            <a class="btn" href="/ARCHIVOS/Discos/IM SORRY & LOVE COLLECTION BACK COVER IMPRESION.pdf" target="_blank" rel="noopener">Abrir</a>
+            
+          </span>
+        </figcaption>
+      </figure>
+
+    </div>
+  </section>
+
+  
+</main>
+
+<footer class="contenedor"><a href="index.html">Inicio</a></footer>
+</body>
+</html>
