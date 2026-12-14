@@ -1,0 +1,162 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+header {
+    font-family: "Playfair Display", serif;
+    background-color: rgb(39, 30, 78);
+    color: white;
+    padding: 50px;
+    font-size: 20px;
+}
+header p{
+    font-family: "Merriweather", serif;
+    max-width: 900px;
+    padding-top: 10px;
+    font-weight: lighter;
+}
+.barra {
+    background-color: #000000;
+    padding: 5px 0;
+    display: flex;
+    align-items: center; 
+}
+
+.barra p{
+    color: white;
+    font-family: "Merriweather", serif;
+    margin: 0;
+    padding-left: 50px;
+    
+}
+.barra p a{
+    text-decoration: none;
+    color: white;
+}
+.negro {
+    background-color: rgb(209, 160, 85); 
+    padding: 5px 0;
+    padding-left: 50px;
+    
+}
+
+.negro p {
+    
+    font-family: "Merriweather", serif;
+    margin: 0;
+}
+nav {
+    background-color: #5c5f8b;
+    font-family: "Merriweather", serif;
+    font-size: 20px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 70px;
+}
+
+nav ul li a {
+    color: white;
+    position: relative;
+    transition: 300ms ease;
+}
+
+nav ul li:hover>a {
+    color: #000000;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    padding: 0;
+    display: block;
+}
+main{
+    padding: 100px;
+    font-family: "Merriweather",serif;
+}
+section {
+    padding-left: 70px;
+    padding-right: 70px;
+}
+section article{
+    padding: 20px;
+}
+section h2{
+    font-size: 30px;
+}
+section article p, section article ul li{
+    font-size: 20px;
+    padding: 10px;
+}
+
+
+footer {
+  background: linear-gradient(135deg, rgb(39, 30, 78), #1a1339);
+  color: white;
+  padding: 50px 20px 20px 20px;
+  font-family: "Merriweather", serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-col h3, .footer-col h4 {
+  margin-bottom: 15px;
+  font-size: 20px;
+  color: rgb(209, 160, 85);
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin: 8px 0;
+}
+
+.footer-col ul li a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: rgb(209, 160, 85);
+}
+
+.socials a {
+  margin-right: 10px;
+  font-size: 20px;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.socials a:hover {
+  color: rgb(209, 160, 85);
+}
+
+.footer-bottom {
+  margin-top: 30px;
+  text-align: center;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  padding-top: 15px;
+  font-size: 14px;
+}
